@@ -471,7 +471,7 @@
             <mxRectangle height="80" width="179" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vHnDoD-RooC9cJKy0WW6-23" parent="vHnDoD-RooC9cJKy0WW6-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="I2C1 (PB8/PB9)" vertex="1">
+        <mxCell id="vHnDoD-RooC9cJKy0WW6-23" parent="vHnDoD-RooC9cJKy0WW6-22" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="SPI1 (PB8/PB9)" vertex="1">
           <mxGeometry height="80" width="180" x="179" as="geometry">
             <mxRectangle height="80" width="180" as="alternateBounds" />
           </mxGeometry>
@@ -494,7 +494,7 @@
             <mxRectangle height="80" width="179" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="vHnDoD-RooC9cJKy0WW6-19" parent="vHnDoD-RooC9cJKy0WW6-18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="I2C1 (shared bus)" vertex="1">
+        <mxCell id="vHnDoD-RooC9cJKy0WW6-19" parent="vHnDoD-RooC9cJKy0WW6-18" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=16;" value="SPI1 (shared bus)" vertex="1">
           <mxGeometry height="80" width="180" x="179" as="geometry">
             <mxRectangle height="80" width="180" as="alternateBounds" />
           </mxGeometry>
