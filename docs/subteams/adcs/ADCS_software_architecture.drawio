@@ -138,7 +138,7 @@
             <mxPoint x="420" y="367" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="Cxi1u_OriPInhKfezqqb-18" parent="1" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;perimeterSpacing=0;strokeWidth=2;" value="&lt;h2&gt;MCU HAL - FreeRTOS kernel&lt;/h2&gt;&lt;div&gt;Timers - I2C - SPI - ADC - PWM - CAN peripheral - GPIO&lt;/div&gt;" vertex="1">
+        <mxCell id="Cxi1u_OriPInhKfezqqb-18" parent="1" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;perimeterSpacing=0;strokeWidth=2;" value="&lt;h2&gt;MCU HAL - FreeRTOS kernel&lt;/h2&gt;&lt;div&gt;Timers - SPI - ADC - PWM - CAN peripheral - GPIO&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="640" x="160" y="537" as="geometry" />
         </mxCell>
         <mxCell id="Cxi1u_OriPInhKfezqqb-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h2&gt;HAL&lt;/h2&gt;" vertex="1">
